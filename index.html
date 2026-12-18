@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Portfolio - Nerih | KREATECH</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="index.css">
+    <script>src="index.js" async defer</script>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Portfolio</a>
+        <nav class="nav">
+            <a href="#sig1" class="a">Présentation</a>
+            <a href="#sig2" class="a">Activité</a>
+            <a href="#sig3" class="a">Galerie</a>
+            <a href="#signet" class="a">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECTION 1 : PRÉSENTATION -->
+        <section id="sig1" class="intro">
+            <div class="img_intro">
+                <img src="Images/nerih.jpg" alt="Photo de Nerih">
+            </div>
+            <div class="text_intro">
+                <h1>Nerih</h1>
+                <p>Nerih est une figure incontournable de la nouvelle scène gospel urbaine francophone. D'origine malgache, il grandit dans un environnement où la musique et la foi occupent une place centrale, bercé par un père pianiste et guitariste. C'est d'ailleurs à l'église, derrière une batterie, qu'il fait ses premiers pas musicaux avant de se découvrir une véritable passion pour le chant et le rap en 2020.</p>
+                <p>Refusant de s'enfermer dans une seule case, Nerih développe une signature sonore unique qui fusionne rap, R&amp;B et sonorités afro, avec la foi chrétienne comme fil conducteur. Son écriture directe, authentique et pleine d'énergie parle des réalités de la vie, des combats intérieurs et de l'espérance en Dieu.</p>
+                <p>Après s'être fait remarquer avec des titres comme <em>Pas le temps</em> (cumulant plusieurs millions de vues sur YouTube), il pose les bases de son univers avec son premier EP, <em>For God</em> (2023), porté par le succès du morceau <em>Arriver</em>. En 2024, il franchit un cap décisif avec la sortie de son premier album, <em>My Story</em>, un projet introspectif qui affirme son identité artistique et son témoignage.</p>
+                <p>Artiste prolifique, Nerih enchaîne les singles marquants — tels que <em>Sacrifice</em>, <em>Cité d'or</em>, <em>Fardeaux</em> ou encore <em>Je dois</em> — ainsi que des collaborations remarquées, notamment avec Chris Rtzk (<em>Jésus est le bon</em>) et Tendry (<em>Le code</em>). À travers chaque titre, il poursuit une mission claire : proposer une musique contemporaine, percutante et inspirante qui élève les âmes et rassemble les générations.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 2 : SECTEUR D'ACTIVITÉ -->
+        <section id="sig2" class="activite">
+            <h1>Secteur d'Activité</h1>
+            <div class="activite_sous">
+                <article class="carte reveal-card">
+                    <h2>Artiste | Auteur-Compositeur-Interprète | Rap Gospel &amp; Musiques Urbaines</h2>
+                    <p>Nerih est une figure montante et incontournable de la scène musicale chrétienne francophone. D’origine malgache, il s’est imposé par une approche authentique et décomplexée de la musique urbaine, fusionnant avec aisance le Rap, le R&amp;B, l'Afro et le Beatbox, avec la foi chrétienne comme fil conducteur.</p>
+                    <img src="Images/nerih1.jpg" alt="Nerih studio portrait">
+                </article>
+
+                <article class="carte reveal-card">
+                    <h2>Identité &amp; Direction Artistique</h2>
+                    <p>À la suite d’une rencontre spirituelle déterminante durant la période du Covid, Nerih décide de mettre son talent au service d'un message d'espérance, d'identité et de transformation. Loin des clichés, son écriture se veut directe, sincère et ancrée dans le réel, créant un véritable pont entre culture street et message de l'Évangile.</p>
+                    <img src="Images/nerih2.jpg" alt="Nerih direction artistique">
+                </article>
+
+                <article class="carte reveal-card">
+                    <h2>Discographie &amp; Scène Live</h2>
+                    <p>De l'EP <em>For God</em> à l'album <em>My Story</em>, Nerih développe des projets visuels et musicaux complets. Disponible pour des concerts, festivals, conférences jeunesse et collaborations artistiques, il offre une prestation scénique énergique et fédératrice.</p>
+                    <img src="Images/nerih3.jpg" alt="Nerih scène et album">
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION 3 : GALERIE CARROUSEL + ZOOM -->
+        <section id="sig3" class="galerie-section">
+            <h1>Galerie</h1>
+            <p class="galerie-indice">Utilisez les flèches pour parcourir ou cliquez sur l'image centrale pour zoomer</p>
+
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev-btn" id="prevBtn" aria-label="Image précédente">&#10094;</button>
+
+                <div class="carousel-stage" id="carouselStage">
+                    <div class="carousel-slide" data-caption="Nerih — Portrait Studio">
+                        <img src="Images/nerih1.jpg" alt="Nerih portrait 1">
+                    </div>
+                    <div class="carousel-slide" data-caption="Nerih — Shooting Urbain">
+                        <img src="Images/nerih2.jpg" alt="Nerih portrait 2">
+                    </div>
+                    <div class="carousel-slide" data-caption="Nerih — Album My Story">
+                        <img src="Images/nerih3.jpg" alt="Nerih My Story">
+                    </div>
+                    <div class="carousel-slide" data-caption="Nerih — EP For God">
+                        <img src="Images/nerih4.jpg" alt="Nerih For God">
+                    </div>
+                    <div class="carousel-slide" data-caption="Nerih — Session Visuelle">
+                        <img src="Images/neirh3.jpg" alt="Nerih veste rouge">
+                    </div>
+                </div>
+
+                <button class="carousel-btn next-btn" id="nextBtn" aria-label="Image suivante">&#10095;</button>
+            </div>
+
+            <div class="carousel-caption" id="carouselCaption"></div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </section>
+
+        <!-- SECTION 4 : CONTACT -->
+        <section id="signet" class="contact">
+            <h1>Contact</h1>
+            <div class="conteneur">
+                <div class="sous_conteneur">
+                    <a href="https://facebook.com" class="a" target="_blank" rel="noopener">
+                        <img src="Images/Facebook.png" alt="Facebook" class="lien">
+                        <span>Facebook</span>
+                    </a>
+                </div>
+                <div class="sous_conteneur">
+                    <a href="https://instagram.com" class="a" target="_blank" rel="noopener">
+                        <img src="Images/instagram.jpg" alt="Instagram" class="lien">
+                        <span>Instagram</span>
+                    </a>
+                </div>
+                <div class="sous_conteneur">
+                    <a href="https://tiktok.com" class="a" target="_blank" rel="noopener">
+                        <img src="Images/Tik_Tok.png" alt="TikTok" class="lien">
+                        <span>TikTok</span>
+                    </a>
+                </div>
+                <div class="sous_conteneur">
+                    <a href="https://wa.me/" class="a" target="_blank" rel="noopener">
+                        <img src="Images/WathsApp.jpg" alt="WhatsApp" class="lien">
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+                <div class="sous_conteneur">
+                    <a href="mailto:contact@exemple.com" class="a">
+                        <img src="Images/gmail.jpg" alt="Gmail" class="lien">
+                        <span>Gmail</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODALE ZOOM (LIGHTBOX) -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Précédente">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Agrandissement">
+            <p id="lightboxText"></p>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Suivante">&#10095;</button>
+    </div>
+
+    <footer>
+        <div>
+            <a href="index.html" class="logo">Portfolio</a>
+        </div>
+        <div class="liens_rapide">
+            <h6>Liens rapides</h6>
+            <a href="#sig1" class="a">Présentation</a>
+            <a href="#sig2" class="a">Activité</a>
+            <a href="#sig3" class="a">Galerie</a>
+            <a href="#signet" class="a">Contact</a>
+        </div>
+        <div class="liens_rapide">
+            <h6>Réseaux</h6>
+            <a href="https://facebook.com" class="a" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://instagram.com" class="a" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://tiktok.com" class="a" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://wa.me/" class="a" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:contact@exemple.com" class="a">Gmail</a>
+        </div>
+        <div class="droit">
+            &copy; Tous droits réservés — Réalisé par <strong>KREATECH</strong>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
